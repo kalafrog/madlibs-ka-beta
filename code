@@ -1,0 +1,62 @@
+#include <iostream>
+#include <string>
+#include <cstdlib>
+#include <ctime>
+
+using namespace std;
+
+int main()
+{
+    srand(time(0));
+
+    int story = rand() % 3;
+    string noun;
+    string verb;
+    string adjective;
+    string place;
+   
+
+    cout << "Welcome to Mad Libs!" << endl;
+ 
+    cout << "Enter a noun: ";
+    getline(cin, noun);
+
+    cout << "Enter a verb: ";
+    getline(cin, verb);
+
+    cout << "Enter an adjective: ";
+    getline(cin, adjective);
+
+    cout << "Enter a place: ";
+    getline(cin, place);
+
+    cout << "\n----- Your Story -----\n\n";
+
+    if (story == 0)
+    {
+        cout << "\nOne day, a " << adjective << " " << noun
+            << " decided to " << verb
+            << " in " << place << "." << endl;
+
+        cout << "Everyone laughed and it became a legendary story!" << endl;
+    }
+    else if (story == 1)
+    {
+        cout << "\nA " << adjective << " " << noun
+            << " escaped from the zoo and started to "
+            << verb << " through " << place << "." << endl;
+
+        cout << "People couldn't believe their eyes!" << endl;
+    }
+    else
+    {
+        cout << "\nWhile visiting " << place << ", a "
+            << adjective << " " << noun
+            << " suddenly began to " << verb << "." << endl;
+
+        cout << "The news spread across the entire world!" << endl;
+    }
+    cout << "Everyone laughed and it became a legendary story!" << endl;
+
+    return 0;
+}
