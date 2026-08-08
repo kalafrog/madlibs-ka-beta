@@ -7,56 +7,74 @@ using namespace std;
 
 int main()
 {
-    srand(time(0));
+    // Seed the random number generator
+    srand(static_cast<unsigned int>(time(0)));
 
+    // Choose a random story
     int story = rand() % 3;
+
+    // Variables for user input
     string noun;
     string verb;
     string adjective;
     string place;
-   
 
-    cout << "Welcome to Mad Libs!" << endl;
- 
-    cout << "Enter a noun: ";
+    // Title
+    cout << "========================================\n";
+    cout << "            M A D   L I B S\n";
+    cout << "========================================\n\n";
+
+    cout << "Welcome to Mad Libs!\n";
+    cout << "Let's create a completely random story.\n\n";
+
+    // Get user input
+    cout << "Enter a noun       : ";
     getline(cin, noun);
 
-    cout << "Enter a verb: ";
+    cout << "Enter a verb       : ";
     getline(cin, verb);
 
-    cout << "Enter an adjective: ";
+    cout << "Enter an adjective : ";
     getline(cin, adjective);
 
-    cout << "Enter a place: ";
+    cout << "Enter a place      : ";
     getline(cin, place);
 
-    cout << "\n----- Your Story -----\n\n";
+    // Story header
+    cout << "\n========================================\n";
+    cout << "              YOUR STORY\n";
+    cout << "========================================\n\n";
 
+    // Generate random story
     if (story == 0)
     {
-        cout << "\nOne day, a " << adjective << " " << noun
-            << " decided to " << verb
-            << " in " << place << "." << endl;
+        cout << "One day, a " << adjective << " " << noun
+             << " decided to " << verb
+             << " in " << place << ".\n\n";
 
-        cout << "Everyone laughed and it became a legendary story!" << endl;
+        cout << "Everyone laughed, and it became a legendary story!\n";
     }
     else if (story == 1)
     {
-        cout << "\nA " << adjective << " " << noun
-            << " escaped from the zoo and started to "
-            << verb << " through " << place << "." << endl;
+        cout << "A " << adjective << " " << noun
+             << " escaped from the zoo and started to "
+             << verb << " through " << place << ".\n\n";
 
-        cout << "People couldn't believe their eyes!" << endl;
+        cout << "People couldn't believe their eyes!\n";
     }
     else
     {
-        cout << "\nWhile visiting " << place << ", a "
-            << adjective << " " << noun
-            << " suddenly began to " << verb << "." << endl;
+        cout << "While visiting " << place << ", a "
+             << adjective << " " << noun
+             << " suddenly began to " << verb << ".\n\n";
 
-        cout << "The news spread across the entire world!" << endl;
+        cout << "The news spread across the entire world!\n";
     }
-    cout << "Everyone laughed and it became a legendary story!" << endl;
+
+    cout << "\n========================================\n";
+    cout << "          Thanks for playing!\n";
+    cout << "========================================\n";
 
     return 0;
 }
+
