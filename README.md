@@ -77,4 +77,4 @@ Everyone laughed and it became a legendary story!
 - Improve the user interface.
 - Replace `if/else` statements with a more scalable design.
 
-https://www.youtube.com/watch?v=Aq5WXmQQooo
+
